@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I’m Ramya Reddy Gotika — a creative software engineer who loves crafting elegant code, meaningful AI experiences, and thoughtful product design.
+I’m Ramya Reddy Gotika, a creative software engineer who loves crafting elegant code, meaningful AI experiences, and thoughtful product design.
 
 I build clean, practical software with a witty, creative edge. My GitHub is where I share polished projects, experiment privately, and keep a strong focus on quality and clarity.
 
